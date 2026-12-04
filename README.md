@@ -6,7 +6,7 @@
 | :--- | :--- |
 | 📦 **Repository** | `https://github.com/nixbytes/nixbytes` |
 | 🛠️ **Languages** | c md yml h |
-| 📈 **Commits** | 97 |
+| 📈 **Commits** | 98 |
 | ✨ **Latest** | docs: update repository summary [skip ci] |
 | 🎓 **Skill** | Intermediate 🚀 |
 | 📁 **Files** | 8 |
