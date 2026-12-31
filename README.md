@@ -13,11 +13,11 @@ I serve the Omnissiah. Hello, fellow tech adventurers. By day, I work as a secur
 | :--- | :--- |
 | 📦 **Repository** | `https://github.com/nixbytes/nixbytes` |
 | 🛠️ **Languages** | c md yml h |
-| 📈 **Commits** | 125 |
-| ✨ **Latest** | docs: update repository summary [skip ci] |
+| 📈 **Commits** | 137 |
+| ✨ **Latest** | Add git pull before pushing changes in workflow |
 | 🎓 **Skill** | Intermediate 🚀 |
 | 📁 **Files** | 8 |
-| 📝 **Lines** | 432 |
+| 📝 **Lines** | 445 |
 | 📊 **Activity** | `[#-------------------]` |
 
 ### 🌍 Account Language Distribution
