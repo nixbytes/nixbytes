@@ -34,9 +34,3 @@ Go           [####----------------] 22.7%
 
 - **Languages:** Rust, Python, C, JavaScript
 - **Technologies:** WebAssembly (WASM), Git, Linux, Shell Scripting
-
-
-## 📊 𝖦𝗂𝗍𝗁𝗎𝖻 𝖲𝗍𝖺𝗍𝗌
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nixbytes&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nixbytes&layout=compact&theme=tokyonight)
