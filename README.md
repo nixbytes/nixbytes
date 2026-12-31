@@ -16,13 +16,6 @@ Welcome to the neural interface of `nixbytes`. I am a developer focused on build
 | **𝖠𝖼𝗍𝗂𝗏𝗂𝗍𝗒** | `[█ ░░░░░░░░░░░░░░░░░░░]` |
 <!-- REPO_SUMMARY_END -->
 
-## 🚀 Featured Projects
-
-- **[ArmShell](https://github.com/nixbytes/ArmShell)** - A specialized shell for ARM architectures.
-- **[NPT_CLI](https://github.com/nixbytes/NPT_CLI)** - A powerful command-line interface for network processing tasks.
-- **[PizzaWiki](https://github.com/nixbytes/pizzawiki)** - A collaborative wiki for pizza enthusiasts.
-- **[Spiro](https://github.com/nixbytes/spiro)** - Geometric visualization tool.
-
 ## 🛠️ 𝖳𝖾𝖼𝗁 𝖲𝗍𝖺𝖼𝗄
 
 - **Languages:** Rust, Python, C, JavaScript
