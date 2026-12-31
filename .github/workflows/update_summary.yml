@@ -34,6 +34,7 @@ jobs:
 
       - name: Commit and Push changes
         run: |
+          git pull
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@github.com"
           git add README.md
